@@ -1,0 +1,33 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: aliceblue;
+    background-color: rgb(37, 37, 37);
+}
+.container{
+    height: 200px;
+    width: 250px;
+    border-radius: 20px;
+    background-color: rgb(15, 15, 15);
+    display: flex;
+    padding: 50px;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+}
+svg:hover{
+    cursor: pointer;
+}
+input{
+    border-radius: 20px;
+    background-color: rgb(54, 54, 54);
+    border-style: none;
+    padding: 10px;
+    width: 200px;
+}
+span{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
